@@ -6,7 +6,7 @@
 - **MySQL:** MySQL is a database management system used to store and manage data.
 - **RDBMS:** RDBMS stores data in tables and connects related tables using keys.
 - **MySQL Workbench:** It is a graphical tool used to create databases, manage tables, and execute SQL queries.
-2. Client vs Server
+## 2. Client vs Server
 
 A client is a device or application that requests information from a server. A server receives the request, processes it, and sends the required response.
 
