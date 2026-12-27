@@ -7,32 +7,10 @@
 - **RDBMS:** RDBMS stores data in tables and connects related tables using keys.
 - **MySQL Workbench:** It is a graphical tool used to create databases, manage tables, and execute SQL queries.
 
-## 2. Client vs Server
+## 3. Primary Key vs Foreign Key
 
-A client is a device or application that requests information from a server. A server receives the request, processes it, and sends the required response.
+A Primary Key is a column that uniquely identifies each record in a table. A Foreign Key is a column that connects two tables by referring to the Primary Key of another table.
 
-**Example:** In a college library, a student requests a book from the librarian. The student acts as the client, and the librarian acts like the server by processing the request and providing the book.
-3. Primary Key vs Foreign Key
-1. Primary Key (PK)
-A Primary Key is a column that uniquely identifies each record in a table.
+**TrustBank Example:** In the Customer table, CustomerID is the Primary Key. In the Account table, CustomerID is the Foreign Key used to connect customer details with their account information.
 
-Example – TrustBank Customer Table
-CustomerID (PK)	CustomerName
-C00001	Priya
-C00002	Ravi
-C00003	Kumar
-Here, CustomerID is the Primary Key because every customer has a unique ID.
-2. Foreign Key (FK)
-A Foreign Key is a column that connects one table to another table. It refers to a Primary Key in another table.
 
-Example – TrustBank Account Table
-AccountID	CustomerID (FK)	AccountType
-TB0001	C00001	Savings
-TB0002	C00001	FD
-TB0003	C00002	Current
-Here, CustomerID is a Foreign Key because it connects the Account table with the Customer table.
-Difference
-Primary Key	Foreign Key
-Uniquely identifies each record.	Connects two tables.
-Cannot contain duplicate values.	Can contain duplicate values.
-Identifies records in its own table.	References a key in another table.
