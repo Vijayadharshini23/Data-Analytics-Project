@@ -12,5 +12,11 @@
 A Primary Key is a column that uniquely identifies each record in a table. A Foreign Key is a column that connects two tables by referring to the Primary Key of another table.
 
 **TrustBank Example:** In the Customer table, CustomerID is the Primary Key. In the Account table, CustomerID is the Foreign Key used to connect customer details with their account information.
+## 4. Banking Concepts
 
+- **Savings Account:** A Savings Account is used by people to keep their money safe and use it for daily needs.
+- **Current Account:** A Current Account is mainly used by business people to deposit and withdraw money regularly.
+- **Fixed Deposit (FD):** A Fixed Deposit allows people to keep money in a bank for a fixed period and earn interest.
+- **NPA (Non-Performing Asset):** NPA is a loan where the borrower has not paid the loan amount or interest for more than 90 days.
+- **CASA (Current Account Savings Account):** CASA is the total money deposited in a bank's Savings Accounts and Current Accounts.
 
