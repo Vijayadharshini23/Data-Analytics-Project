@@ -1,4 +1,4 @@
-# Day 07 – SQL Learning
+# Day 01 – SQL Learning
 
 ## 1. SQL vs MySQL vs RDBMS vs MySQL Workbench
 
