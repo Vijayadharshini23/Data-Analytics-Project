@@ -1,4 +1,4 @@
-###Day-02 SQL Learning
+
 
 ### 1. Branches and Cities
 
