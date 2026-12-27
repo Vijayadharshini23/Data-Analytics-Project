@@ -1,3 +1,5 @@
+###Day-02 SQL Learning
+
 ### 1. Branches and Cities
 
 TrustBank has 12 branches across 7 cities:
