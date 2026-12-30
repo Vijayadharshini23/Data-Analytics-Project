@@ -1,0 +1,63 @@
+SELECT * FROM customers;
+
+SELECT customers.customer_id AS c_id,first_name,last_name FROM customers;
+
+SELECT * FROM customers LIMIT 10;
+
+SELECT distinct CITY FROM customers;
+
+-- To retrive unique values form city
+SELECT count(distinct CITY) FROM customers;
+SELECT * FROM customers LIMIT 10;
+
+SELECT * FROM accounts;
+
+SELECT accounts.account_type FROM accounts;
+
+SELECT count(accounts),distict(account_type) FROM accounts;
+
+SELECT CITY, count(CITY) FROM customers group by CITY;
+
+SELECT * FROM accounts WHERE account_type="Savings";
+
+SELECT * FROM accounts WHERE account_type="Savings" and status="Active";
+
+SELECT * FROM branches;
+
+SELECT customers.customer_id ,first_name,city FROM customers;
+
+SELECT * FROM customers WHERE city="Coimbatore";
+
+SELECT * FROM accounts WHERE account_type="Savings" and status="Active";
+
+SELECT * FROM accounts WHERE account_type="Fixed Deposit";
+
+SELECT * FROM accounts WHERE current_balance>100000;
+
+SELECT * FROM accounts order by current_balance desc LIMIT 5;
+
+SELECT * FROM customers WHERE phone is null;
+
+SELECT distinct account_type FROM accounts;
+
+SELECT * FROM transactions WHERE txn_type= "Debit" AND amount > 5000;
+
+SELECT * FROM transactions;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
