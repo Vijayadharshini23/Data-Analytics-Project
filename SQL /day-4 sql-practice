@@ -1,0 +1,71 @@
+-- total balance across all accounts --
+SELECT * FROM accounts;
+SELECT sum(current_balance) as Total_balance FROM accounts;
+
+ -- the average account balance
+ SELECT avg(current_balance) as Total_balance FROM accounts;
+ 
+ -- how many accounts records are available?
+ SELECT count(account_id) FROM accounts;
+ 
+   -- count non null custmoer ids
+SELECT count(distinct(customer_id)) from customers;
+
+-- identify highest and loswest account balance--
+SELECT max(current_balance),min(current_balance) from accounts;
+
+-- overall account summary-total balance,types of account, counts of account type, how many [dormant,closed,],high balance,lowbalance)
+-- total balnce, account type,total account,status wise account--
+SELECT status, count(*) from accounts group by(status);
+
+-- total balance by account type
+SELECT account_type,sum(current_balance) as total_balance from accounts group by(account_type);
+
+-- number of  transaction by transacction type
+SELECT txn_type, count(txn_type) as transaction_type from transactions group by (txn_type);
+SELECT distinct(txn_type) from transactions;
+
+-- transaction analyzes by channel
+SELECT count(distinct(channel)) as number_of_channels from transactions;
+
+-- number of time eacch channel
+SELECT channel,count(channel) as count_of_channel from transactions group by (channel);
+
+-- max use channel
+select distinct channel, count(*) as no_of_times from transactions group by channel order by no_of_times desc limit 1;
+
+-- Management wants to compare debit and credit transactions across different channels
+select distinct(channel) from transactions;
+
+-- 1. Calculate the total balance of all accounts.
+SELECT sum(current_balance) as Total_balance FROM accounts;
+
+-- 2.Find the number of unique customers in accounts
+SELECT distinct(count(customer_id)) as unique_customer from accounts;
+
+-- 3.Find the average transaction amount for each transaction type
+SELECT txn_type,avg (amount) txn_type from transactions group by txn_type;
+
+-- 4.Display only channels having more than 500 transactions
+SELECT channel,(count(*)) as total_transaction from transactions group by channel having count(*)>500;
+
+-- 5.Find the highest transaction amount for each channel.
+select channel, max(amount) from transactions group by channel;
+
+-- 6.Find account types with an average balance greater than ₹75,000
+select account_type,avg(current_balance) as current_balance from accounts group by account_type having avg(current_balance) >75000;
+
+-- 7.Calculate total debit and credit amounts separately
+select txn_type,sum(amount) from transactions group by txn_type;
+
+-- 8. Find the top five channels based on transaction value
+select channel,max(amount)  from transactions group by channel order by channel desc limit 5;
+
+
+
+
+
+
+
+
+
