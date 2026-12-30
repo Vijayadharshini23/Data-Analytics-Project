@@ -1,0 +1,47 @@
+-- find the account that are not closed
+SELECT distinct status FROM accounts;
+
+select  * FROM accounts WHERE status IN ('Active','Dormant');
+
+SELECT * FROM accounts where status <> 'closed';
+
+ -- I need active account but the account is savings or current
+ -- to try between 
+SELECT * FROM accouts WHERE status = 'active' AND (account_type = 'Savings' OR 'current'); 
+
+-- the bank wants customers from chennai, madurai use or alter
+
+-- the accounts with balance 25k to 1L
+
+SELECT * FROM accounts WHERE current_balance between 25000 and 100000  order by current_balance asc;
+-- the account with not balance 25k to 1L
+SELECT * FROM accounts WHERE current_balance not between 25000 and 100000  order by current_balance asc;
+
+-- find the transaction during 2025
+
+SELECT * FROM transactions;
+
+SELECT *FROM transactions WHERE txn_datetime >='2025-01-01' AND txn_datetime <= '2025-12-31';
+
+-- I want the customer name whose starting letter a 
+
+SELECT first_name FROM customers where first_name like 'A%';
+
+-- names containg raj
+
+SELECT * FROM customers WHERE first_name like 'Kumar' OR last_name like 'kumar';
+
+SELECT * FROM customers WHERE first_name ;
+
+-- custmer name 5 characters
+
+SELECT  first_name FROM customers where first_name like '_____';
+
+
+
+
+
+
+
+
+ 
